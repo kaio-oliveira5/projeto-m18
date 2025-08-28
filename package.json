@@ -4,7 +4,8 @@
   "description": "Exercício M19 - Sorteador com Grunt, LESS e Uglify",
   "main": "Gruntfile.js",
   "scripts": {
-    "start": "grunt"
+    "grunt": "grunt",
+    "build": "grunt"
   },
   "devDependencies": {
     "grunt": "^1.6.1",
