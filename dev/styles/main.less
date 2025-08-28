@@ -1,0 +1,75 @@
+@corPrimaria:  #e67e22;
+@corDeFundo: #69666677;
+@corSecundaria: #fff;
+@corResultado: #000;
+@fonte: 'Arial', sans-serif;
+
+body {
+  font-family: @fonte;
+  background: #69666677;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: @corSecundaria;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 300px;
+  width: 100%;
+
+  h1 {
+    margin-bottom: 1rem;
+    color: @corPrimaria;
+  }
+
+  .inputs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    label {
+      display: flex;
+      flex-direction: column;
+      font-size: 0.9rem;
+      align-items: center;
+    }
+
+    input {
+      margin-top: 0.3rem;
+      padding: 0.4rem;
+      border: 1px solid @corSecundaria;
+      border-radius: 5px;
+      text-align: center;
+      width: 60px;
+    }
+  }
+
+  button {
+    background: @corPrimaria;
+    color: @corSecundaria;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s;
+
+    &:hover {
+      background: darken(@corPrimaria, 30%);
+    }
+  }
+
+  #resultado {
+    margin-top: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: @corResultado;
+  }
+}
